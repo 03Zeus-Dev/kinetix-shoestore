@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KINETIX — Energy You Wear</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header__row">
+      <a href="#top" class="logo">KINETIX</a>
+
+      <nav class="nav" id="nav">
+        <a href="#shop" class="nav__link">Shop</a>
+        <a href="#how" class="nav__link">How it works</a>
+        <a href="#drop" class="nav__link">Drop 04</a>
+        <a href="#notify" class="nav__link">About</a>
+      </nav>
+
+      <button class="cart" id="cartButton" aria-label="View cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/>
+          <path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6"/>
+        </svg>
+        <span class="cart__count" id="cartCount">0</span>
+      </button>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="sentinel" id="sentinel"></div>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Kinetic Footwear — Drop 04</p>
+          <h1 class="hero__title">Energy you<br>wear.</h1>
+          <p class="hero__sub">Every step you take charges the sole. KINETIX converts ordinary motion into
+            stored energy that powers adaptive cushioning, real‑time fit, and a sole that lights with every stride.</p>
+          <div class="hero__actions">
+            <a href="#shop" class="btn btn--primary">Shop the drop</a>
+            <a href="#how" class="btn btn--ghost">See how it charges</a>
+          </div>
+        </div>
+
+        <div class="hero__pulse" aria-hidden="true">
+          <svg viewBox="0 0 480 200" class="pulse-svg">
+            <path class="pulse-path"
+              d="M0,100 L60,100 L80,40 L100,160 L120,60 L140,140 L160,100 L220,100 L240,30 L260,170 L280,100 L480,100" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"><span class="divider__dot"></span></div>
+
+    <!-- SHOP -->
+    <section class="section" id="shop">
+      <div class="container">
+        <p class="eyebrow reveal">Drop 04 — Now charging</p>
+        <h2 class="section__title reveal">Six builds. One charge sole.</h2>
+
+        <div class="grid grid--products">
+
+          <article class="card reveal">
+            <div class="card__accent"></div>
+            <div class="card__glyph">PULSE ONE</div>
+            <h3 class="card__name">Pulse One</h3>
+            <p class="card__desc">Our signature charge‑sole runner. Balanced cushioning, all‑day capture.</p>
+            <div class="card__row">
+              <span class="card__price">$268</span>
+              <button class="btn btn--small add-btn">Add</button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__accent"></div>
+            <div class="card__glyph">DRIFT LOW</div>
+            <h3 class="card__name">Drift Low</h3>
+            <p class="card__desc">Lightweight everyday charger. Tuned for walking, low‑impact capture.</p>
+            <div class="card__row">
+              <span class="card__price">$214</span>
+              <button class="btn btn--small add-btn">Add</button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__accent"></div>
+            <div class="card__glyph">SURGE HIGH</div>
+            <h3 class="card__name">Surge High</h3>
+            <p class="card__desc">High‑top silhouette with max energy capacity for long sessions.</p>
+            <div class="card__row">
+              <span class="card__price">$292</span>
+              <button class="btn btn--small add-btn">Add</button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__accent"></div>
+            <div class="card__glyph">ARC TRAINER</div>
+            <h3 class="card__name">Arc Trainer</h3>
+            <p class="card__desc">Built for lateral, explosive movement. Reinforced charge fibers.</p>
+            <div class="card__row">
+              <span class="card__price">$238</span>
+              <button class="btn btn--small add-btn">Add</button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__accent"></div>
+            <div class="card__glyph">GLIDE MONO</div>
+            <h3 class="card__name">Glide Mono</h3>
+            <p class="card__desc">Minimal single‑piece upper over a full charge sole.</p>
+            <div class="card__row">
+              <span class="card__price">$206</span>
+              <button class="btn btn--small add-btn">Add</button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__accent"></div>
+            <div class="card__glyph">VOLT RACER</div>
+            <h3 class="card__name">Volt Racer</h3>
+            <p class="card__desc">Race‑tuned geometry for instant energy release off the line.</p>
+            <div class="card__row">
+              <span class="card__price">$254</span>
+              <button class="btn btn--small add-btn">Add</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"><span class="divider__dot"></span></div>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how">
+      <div class="container">
+        <p class="eyebrow reveal">The charge cycle</p>
+        <h2 class="section__title reveal">How a footstep becomes power.</h2>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title">Capture</h3>
+            <p class="step__desc">Piezo fibers woven through the midsole convert footstrike pressure into electrical charge, no extra effort from you.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__num">02</span>
+            <h3 class="step__title">Store</h3>
+            <p class="step__desc">A flexible cell strip banks that charge across your day. No cables, no docking, no charge anxiety.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__num">03</span>
+            <h3 class="step__title">Release</h3>
+            <p class="step__desc">Stored energy powers adaptive cushioning zones and the sole's light strip, tuned in real time to your stride.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider"><span class="divider__dot"></span></div>
+
+    <!-- NOTIFY -->
+    <section class="section section--cta" id="notify">
+      <div class="container cta__box reveal">
+        <h2 class="section__title">Get notified before Drop 05 charges up.</h2>
+        <p class="cta__sub">One email. No spam. Early access to the next build.</p>
+        <form class="cta__form" id="notifyForm">
+          <input type="email" placeholder="you@email.com" required class="cta__input" aria-label="Email address">
+          <button type="submit" class="btn btn--primary">Notify me</button>
+        </form>
+        <p class="cta__status" id="ctaStatus" aria-live="polite"></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__row">
+      <a href="#top" class="logo">KINETIX</a>
+      <nav class="footer__nav">
+        <a href="#shop">Shop</a>
+        <a href="#how">How it works</a>
+        <a href="#drop">Drop 04</a>
+        <a href="#notify">About</a>
+      </nav>
+      <p class="footer__copy">© <span id="year"></span> KINETIX. A concept store built for learning.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
